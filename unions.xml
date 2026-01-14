@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE unions [
+    <!-- Aquí van las reglas de los elementos -->
+    <!ELEMENT unions (union+)>
+    <!ELEMENT union (name, number-affiliated, headquarter, sectors, spokeperson)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT number-affiliated (#PCDATA)>
+    <!ELEMENT headquarter (#PCDATA)>
+    <!ELEMENT sectors (sector)>
+    <!ELEMENT sector (name, city)>
+    <!ELEMENT city (#PCDATA)>
+    <!ELEMENT spokeperson (#PCDATA)>
+    <!ATTLIST union id CDATA #REQUIRED>
+]>
+
+<unions>
+    <union id="53" >
+        <name>CGT</name>
+        <number-affiliated>1200</number-affiliated>
+        <headquarter>C/ Trévere 25</headquarter>
+        <sectors>
+            <sector>
+                <name>Enseñanza</name>
+                <city>Madrid</city>
+            </sector>
+        </sectors>
+        <spokeperson>Víctor</spokeperson>
+    </union>
+    <union id="54">
+        <name>CCOO</name>
+        <number-affiliated>1300</number-affiliated>
+        <headquarter>C/ Pez 8</headquarter>
+        <sectors>
+            <sector>
+                <name>Enseñanza</name>
+                <city>Madrid</city>
+            </sector>
+        </sectors>
+        <spokeperson>Víctor</spokeperson>
+    </union>
+</unions>
