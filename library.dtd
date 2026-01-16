@@ -31,6 +31,10 @@
 <!ELEMENT isbn (#PCDATA)>
 <!ELEMENT price (#PCDATA)>
 
+<!-- Optional description with mixed content -->
+<!-- Tienes que garantizar que description pueda tener dentro etiquetas HTML -->
+<!ELEMENT description (#PCDATA)*>
+
 <!-- Attribute declarations -->
 
 <!-- Book attributes -->
