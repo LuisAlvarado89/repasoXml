@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE library SYSTEM "library.dtd">
+<library>
+    <book>
+        <title>Rebelión en la granja</title>
+        <author>
+            <firstname>George</firstname>
+            <lastname>Orwell</lastname>
+            <nationality>UK</nationality>
+        </author>
+    </book>
+</library>
