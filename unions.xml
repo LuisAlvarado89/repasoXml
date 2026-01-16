@@ -10,23 +10,28 @@
     <!ELEMENT sector (name, city)>
     <!ELEMENT city (#PCDATA)>
     <!ELEMENT spokeperson (#PCDATA)>
-    <!ATTLIST union id CDATA #REQUIRED>
+    <!ATTLIST union id ID #REQUIRED>
+    <!ATTLIST union language (es|en|ar) #REQUIRED >
+    <!ATTLIST union country CDATA "Spain">
+    <!ENTITY city "Madrid">
+
 ]>
 
 <unions>
-    <union id="53" >
+    <union id="a53" language="en" country="UK">
         <name>CGT</name>
         <number-affiliated>1200</number-affiliated>
         <headquarter>C/ Trévere 25</headquarter>
         <sectors>
             <sector>
-                <name>Enseñanza</name>
-                <city>Madrid</city>
+                <name>Enseñanza&lt;Secundaria&gt;</name>
+                <!-- Enseñanza<Secundaria> -->
+                <city>&city;</city>
             </sector>
         </sectors>
         <spokeperson>Víctor</spokeperson>
     </union>
-    <union id="54">
+    <union id="a54" language="es">
         <name>CCOO</name>
         <number-affiliated>1300</number-affiliated>
         <headquarter>C/ Pez 8</headquarter>
