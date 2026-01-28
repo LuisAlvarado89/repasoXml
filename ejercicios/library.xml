@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE library SYSTEM "library.dtd">
 <library>
-    <book>
-        <title>Rebelión en la granja</title>
+    <book id="A78Z" available="no" language="es" format="ebook">
+        <title>Han cantado bingo</title>
         <author>
-            <firstname>George</firstname>
-            <lastname>Orwell</lastname>
-            <nationality>UK</nationality>
+            <firstname>Lana</firstname>
+            <lastname>Corujo</lastname>
+            
         </author>
     </book>
 </library>
