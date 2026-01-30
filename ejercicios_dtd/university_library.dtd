@@ -1,0 +1,6 @@
+<!ELEMENT university_library (department, library_services)>
+<!ELEMENT department (course)>
+
+<!ATTLIST department 
+    name CDATA #REQUIRED
+    code ID #REQUIRED>

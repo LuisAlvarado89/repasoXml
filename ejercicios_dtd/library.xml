@@ -6,7 +6,13 @@
         <author>
             <firstname>Lana</firstname>
             <lastname>Corujo</lastname>
-            
         </author>
+
+        <publication>
+            <publisher>asdf</publisher>
+            <year>2025</year>
+        </publication>
+        <isbn>asdf</isbn>
+        <price>987</price>
     </book>
 </library>
