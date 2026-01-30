@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pc>
+    <processor brand="intel">5GHz</processor>
+    <ram-slots>
+        <ram>6</ram> <!-- solo el entero -->
+        <ram>8</ram>
+    </ram-slots>
+    <screen>
+        <inches>19.1</inches>   <!-- decimal -->
+        <resolution>5</resolution>
+    </screen>
+</pc>
