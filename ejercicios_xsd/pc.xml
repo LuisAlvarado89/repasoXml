@@ -5,7 +5,7 @@ xsi:schemaLocation="http://tierno.es/pc pc.xsd">
     <processor brand="intel" hz="5Ghz"></processor>
     <keyboard lang="es">Logitech</keyboard>
     <speaker>
-        <power>5</power> <!-- valores entre 2 y 10 -->
+        <power>2</power> <!-- valores entre 2 y 10 incluidos -->
         <material>plastic</material> <!-- metal/plastico/others-->
     </speaker>
     <ram-slots type="ddr5">

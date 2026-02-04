@@ -38,10 +38,19 @@
                                 </xs:simpleType>
                             </xs:element>
                             <xs:element name="power">
-                                
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:int">
+                                        <xs:minInclusive value="2"/>
+                                        <xs:maxInclusive value="10"/>
+                                    </xs:restriction>
+                                </xs:simpleType>
                             </xs:element>
                         </xs:all>
                     </xs:complexType>
+                </xs:element>
+
+                <xs:element name="ram-slots">
+                    
                 </xs:element>
 
 
