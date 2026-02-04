@@ -1,6 +1,8 @@
-<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="http://tierno.es/pc"
+    elementFormDefault="qualified">
     <xs:element name="pc">
-
 
         <xs:complexType>
             <xs:sequence>
@@ -22,27 +24,28 @@
                         </xs:simpleContent>
                     </xs:complexType>
                 </xs:element>
-                <xs:element name="ram_slots">
+
+                <xs:element name="speaker">
                     <xs:complexType>
-                    <xs:sequence>
-                    <xs:element name="ram" maxOccurs="unbounded" />
+                        <xs:all>
+                            <xs:element name="material">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="metal" />
+                                        <xs:enumeration value="plastic" />
+                                        <xs:enumeration value="other" />
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <xs:element name="power">
+                                
+                            </xs:element>
+                        </xs:all>
+                    </xs:complexType>
                 </xs:element>
+
+
             </xs:sequence>
         </xs:complexType>
     </xs:element>
-    </xs:sequence>
-    </xs:complexType>
-    </xs:element>
 </xs:schema>
-
-<xs:element name="book">
-    <xs:complexType>
-        <xs:simpleContent>
-            <xs:extension base="xs:string">
-                <xs:attribute name="id" type="xs:string" use="required" />
-                <xs:attribute name="lang" type="xs:string" use="optional" />
-                <xs:attribute name="year" type="xs:integer" use="optional" />
-            </xs:extension>
-        </xs:simpleContent>
-    </xs:complexType>
-</xs:element>
