@@ -1,0 +1,48 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="pc">
+
+
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="processor">
+                    <!-- puedo añadir minOccurs y maxOccurs si quiero que aparezcan un número de
+                    veces diferente a 1.
+                 Por defecto minOccurs = maxOccurs = 1-->
+                    <xs:complexType>
+                        <xs:attribute name="brand" type="xs:string" />
+                        <xs:attribute name="hz" type="xs:string" />
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="keyboard">
+                    <xs:complexType>
+                        <xs:simpleContent>
+                            <xs:extension base="xs:string">
+                                <xs:attribute name="lang"></xs:attribute>
+                            </xs:extension>
+                        </xs:simpleContent>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="ram_slots">
+                    <xs:complexType>
+                    <xs:sequence>
+                    <xs:element name="ram" maxOccurs="unbounded" />
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    </xs:sequence>
+    </xs:complexType>
+    </xs:element>
+</xs:schema>
+
+<xs:element name="book">
+    <xs:complexType>
+        <xs:simpleContent>
+            <xs:extension base="xs:string">
+                <xs:attribute name="id" type="xs:string" use="required" />
+                <xs:attribute name="lang" type="xs:string" use="optional" />
+                <xs:attribute name="year" type="xs:integer" use="optional" />
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+</xs:element>
