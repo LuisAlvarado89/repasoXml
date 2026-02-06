@@ -9,7 +9,9 @@
   - Duration: número positivo en minutos
   - PUNTUACIÓN EXTRA: Usar xs:all en vez de xs:sequence
 -->
-<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<catalog xmlns="http://tierno.es/film-catalog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://tierno.es/film-catalog film-catalog.xsd">
     <movie>
         <title>El Padrino</title>
         <year>1972</year>
@@ -23,7 +25,7 @@
         <year>1985</year>
         <genre>sci-fi</genre>
         <genre>comedy</genre>
-        <duration>116</duration>
         <director>Robert Zemeckis</director>
+        <duration>116</duration>
     </movie>
 </catalog>
