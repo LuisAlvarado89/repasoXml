@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
     targetNamespace="http://tierno.es/pc"
+    xmlns:tns="http://tierno.es/pc"
     elementFormDefault="qualified">
-    <xs:element name="pc">
 
+    
+    <xs:element name="pc">
         <xs:complexType>
             <xs:sequence>
                 <xs:element name="processor">
-                    <!-- puedo añadir minOccurs y maxOccurs si quiero que aparezcan un número de
-                    veces diferente a 1.
-                 Por defecto minOccurs = maxOccurs = 1-->
                     <xs:complexType>
                         <xs:attribute name="brand" type="xs:string" />
                         <xs:attribute name="hz" type="xs:string" />
                     </xs:complexType>
                 </xs:element>
+                
                 <xs:element name="keyboard">
                     <xs:complexType>
                         <xs:simpleContent>
                             <xs:extension base="xs:string">
-                                <xs:attribute name="lang"></xs:attribute>
+                                <xs:attribute name="lang" type="xs:string"/>
                             </xs:extension>
                         </xs:simpleContent>
                     </xs:complexType>
@@ -50,10 +50,21 @@
                 </xs:element>
 
                 <xs:element name="ram-slots">
-                    
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="ram" type="xs:positiveInteger" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                        <xs:attribute name="type" use="required"/>
+                    </xs:complexType>
                 </xs:element>
-
-
+                <xs:element name="screen">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="inches" type="xs:string"/>
+                            <xs:element name="resolution" type="xs:decimal"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
             </xs:sequence>
         </xs:complexType>
     </xs:element>
