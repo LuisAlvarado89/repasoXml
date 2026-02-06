@@ -16,4 +16,8 @@ xsi:schemaLocation="http://tierno.es/pc pc.xsd">
         <inches>19.1</inches>   <!-- decimal -->
         <resolution>5</resolution> <!--opcional -->
     </screen>
+    <display>
+        <inches>4</inches>   <!-- decimal -->
+        <resolution>2</resolution> <!--opcional -->
+    </display>
 </pc>
