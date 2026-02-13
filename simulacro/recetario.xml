@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 
 Crea recetario.dtd y recetario.xsd para que se valide el siguiente XML.
-RESTRICCIONES PARA EL XSD:
+En DTD deberás cumplir las restricciones abajo indicadas en cuanto a obligatoriedad de elementos, número de veces que aparecen o los que tienen un listado de posibles valores.
+
+RESTRICCIONES PARA EL XSD (y DTD):
 - Elemento raíz: recetario
 - De 1 a 5 recetas
 - Cada receta tiene:
