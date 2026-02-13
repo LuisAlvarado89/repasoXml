@@ -15,6 +15,22 @@
         </shippingAddress>
     </customer>
     <products>
-
+        <product type="physical">
+            <productCode>asdf</productCode>
+            <description>descripción...</description>
+            <unitPrice>55.3</unitPrice>
+            <quantity>9</quantity>
+        </product>
+         <product type="digital">
+            <productCode>asdf</productCode>
+            <description>descripción...</description>
+            <unitPrice>55.3</unitPrice>
+            <quantity>9</quantity>
+            <discount>5</discount>
+        </product>
     </products>
+    <payment>
+        <method>creditCard</method>
+        <totalAmount>55.6</totalAmount>
+    </payment>
 </order>
