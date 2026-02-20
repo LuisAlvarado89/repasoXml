@@ -16,6 +16,7 @@ RESTRICCIONES PARA EL XSD (y DTD):
   - Precio (decimal positivo)
   - Extras opcionales (0-5 elementos con atributo precio)
 -->
+  <!DOCTYPE concesionario SYSTEM "coche1.dtd">
 <concesionario nombre="Autos Madrid">
     <coche matricula="1234ABC">
         <marca>Seat</marca>

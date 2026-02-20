@@ -14,4 +14,4 @@
 <!ELEMENT textbook (title, authors, edition, publisher?, year?, library_copies*)>
 
 <!ATTLIST textbook isbn CDATA #REQUIRED
-                format (physical | ebook | others) "others">
+     format (physical | ebook | others) "others">

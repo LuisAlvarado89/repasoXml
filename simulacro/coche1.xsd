@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace= "http://tierno.es/coches"
+    xmlns:tns="http://tierno.es/coches"
+    elementFormDefault="qualified" >
+
+    <xs:element name="concesionario">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="coche">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="marca" type="xs:string"/>
+                            <xs:element name="modelo" type="xs:string"/>
+                            <xs:element name="año" type="xs:int"/>
+                            <xs:element name="kilometro" type="xs:int"/>
+                            <xs:element name="precio" type="xs:integer"/>
+                            <xs:element name="extras">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="extra" >
+                                            <xs:complexType>
+                                                <xs:simpleContent>
+                                                    <xs:extension base="xs:string">
+                                                        <xs:attribute name="precio" type="xs:int" use="optional"/>
+                                                    </xs:extension>
+                                                </xs:simpleContent>
+                                                
+                                            </xs:complexType>
+                                    </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="nombre" type="String"/>
+        </xs:complexType>
+    </xs:element>
